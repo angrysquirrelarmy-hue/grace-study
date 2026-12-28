@@ -4,7 +4,7 @@ Grace is a free Bible study program. This branch is the home of the Windows vers
 
 ## Download
 
-**[Grace_0.2.2_x64-setup.exe](https://github.com/angrysquirrelarmy-hue/grace-study/releases/download/windows-v0.2.2/Grace_0.2.2_x64-setup.exe)** (Windows 10 or 11, 64-bit)
+**[Grace_0.2.3_x64-setup.exe](https://github.com/angrysquirrelarmy-hue/grace-study/releases/download/windows-v0.2.3/Grace_0.2.3_x64-setup.exe)** (Windows 10 or 11, 64-bit)
 
 Every Windows version is on the [releases page](https://github.com/angrysquirrelarmy-hue/grace-study/releases); the Windows ones have tags that start with `windows-v`.
 
